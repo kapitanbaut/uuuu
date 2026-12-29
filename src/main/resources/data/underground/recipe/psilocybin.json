@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "underground:glow_spore"
+    },
+    {
+      "item": "underground:synthetic_resin"
+    },
+    {
+      "item": "underground:empty_pouch"
+    }
+  ],
+  "result": {
+    "id": "underground:psilocybin",
+    "count": 1
+  }
+}

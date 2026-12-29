@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="underground"
+version="0.1.0"
+displayName="Underground"
+authors="Underground Team"
+description="""Fictional underground-economy gameplay mod. All crafting materials and processes are invented."""
+[[dependencies.underground]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,22)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.underground]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
